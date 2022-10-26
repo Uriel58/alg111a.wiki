@@ -1,8 +1,11 @@
 [第一周9/7](https://www.facebook.com/ccckmit/videos/1410589399351867?idorvanity=266037214366597)  
 [第二周9/14](https://www.facebook.com/ccckmit/videos/781852066355844?idorvanity=266037214366597)  
 [第三周9/21](https://www.facebook.com/ccckmit/videos/3303498566598300?idorvanity=266037214366597)  
-[第四周9/28](
-[第五周10/5](
-[第六周10/12](
-[第七周10/19](
+[第四周9/28](https://www.facebook.com/ccckmit/videos/1289852611832359?idorvanity=266037214366597)  
+[第五周10/5-1](https://www.facebook.com/ccckmit/videos/621691132831577?idorvanity=266037214366597)  
+[第五周10/5-2](https://www.facebook.com/ccckmit/videos/6107294975970209?idorvanity=266037214366597)  
+[第六周10/12-1](https://www.facebook.com/ccckmit/videos/744939616623524?idorvanity=266037214366597)  
+[第六周10/12-2](https://www.facebook.com/ccckmit/videos/781262666474560?idorvanity=266037214366597)  
+[第七周10/19-1](https://www.facebook.com/ccckmit/videos/798240551230614?idorvanity=266037214366597)  
+[第七周10/19-2](https://www.facebook.com/ccckmit/videos/1595232377546859?idorvanity=266037214366597)  
 [第八周10/26](https://www.facebook.com/ccckmit/videos/1284123919106868?idorvanity=266037214366597)  
