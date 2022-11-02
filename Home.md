@@ -10,3 +10,4 @@
 [第七周10/19-1](https://www.facebook.com/ccckmit/videos/798240551230614?idorvanity=266037214366597)  
 [第七周10/19-2](https://www.facebook.com/ccckmit/videos/1595232377546859?idorvanity=266037214366597)  
 [第八周10/26](https://www.facebook.com/ccckmit/videos/1284123919106868?idorvanity=266037214366597)  
+[第九周11/2](https://www.youtube.com/watch?v=IpOjXGRAyR0&ab_channel=%E9%99%B3%E9%8D%BE%E8%AA%A0)  
