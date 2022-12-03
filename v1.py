@@ -38,5 +38,6 @@ for x1 in range (20):
                         zz = 7 * x1 + 8 * x2 + 2 * x3 + 9 * x4 + 6 * x5
                         if(zz > yy):
                             yy = zz
+                           
 
 print("max=",yy)
