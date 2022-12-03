@@ -1,23 +1,3 @@
-#all combination
-def combination(A, m): # 從 A 陣列中取出 m 個的所有可能性
-	chooses = []
-	c(A, len(A), m, chooses, m)
-
-def c(A, n, k, chooses, m): # 從 A[0..n] 中選取 k 個補進 chooses，如果滿 m 個就印出
-	if len(chooses)==m:
-		print(chooses)
-		return
-	if n <= 0: return
-	c(A,n-1,k,chooses,m) # C(n-1,k) // A[n-1] 沒取到
-
-	chooses.append(A[n-1])
-	c(A,n-1,k-1,chooses,m) # C(n-1,k-1) // A[n-1] 有取到
-	del chooses[-1]
-
-combination([1,2,3,4,5], 3)
-
-
-#隨機
 import random
 
 def randomCombination(pA, k):
@@ -30,6 +10,22 @@ def randomCombination(pA, k):
 	chooses.sort()
 	return chooses
 
-A = [1,2,3,4,5]
-for _ in range(10):
-	print(randomCombination(A, 3))
+def combination(A, m): 
+	chooses1 = []
+	c(A, len(A), m, chooses1, m)
+
+def c(A, n, k, chooses1, m): 
+	if len(chooses1)==m:
+		print(chooses1)
+		return
+	if n <= 0: return
+	c(A,n-1,k,chooses1,m) 
+
+	chooses1.append(A[n-1])
+	c(A,n-1,k-1,chooses1,m) 
+	del chooses1[-1]
+
+combination([1,2,3,4,5,6], 2)
+
+
+
