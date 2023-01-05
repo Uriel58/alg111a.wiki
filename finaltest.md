@@ -2,10 +2,6 @@ https://www.runoob.com/python3/python3-tutorial.html
 
 https://kh-coding.blogspot.com/p/python-46.html?fbclid=IwAR1fGIL7Xvs4P8sINxyhm9aSjmW5EKUW415yJNiVPAfWWIdlCykCGd7IJew
 
-寫到
-
-[Python3 面向对象 | 菜鸟教程 (runoob.com)](https://www.runoob.com/python3/python3-class.html)
-
 費式數列
 
 ```

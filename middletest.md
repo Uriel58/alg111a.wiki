@@ -2,8 +2,6 @@ https://www.runoob.com/python3/python3-tutorial.html
 
 https://kh-coding.blogspot.com/p/python-46.html?fbclid=IwAR1fGIL7Xvs4P8sINxyhm9aSjmW5EKUW415yJNiVPAfWWIdlCykCGd7IJew
 
-寫到函數或陣列
-
 使用python3
 
 python(python2有些問題所以不用)
