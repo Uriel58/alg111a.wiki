@@ -407,7 +407,7 @@ print(next(myiter))
 3
 4
 5
-........................................
+
 class MyNumbers:
   def __iter__(self):
     self.a = 1
@@ -703,7 +703,7 @@ print ("相加後的值為 : ", sum( 20, 20 ))
 相加後的值為 : 40
 
 def myfunc(n):
-  return lambda a : a * n
+  return lambda a : a * n # 給a輸出a*n
  
 mydoubler = myfunc(2)
 mytripler = myfunc(3)
@@ -1769,9 +1769,13 @@ print(x.r, x.i)   # 输出结果：3.0 -4.5
 ```
 
 - self:必須有一個額外的第一個參數名稱，叫self
+  - 是物件導向重要的組成之一
+  - 函數其呼叫第一物件
+  - 就是物件本身
+    - ex1
+
 
 ```
-...............................................
 class Test:
     def prt(self):
         print(self)
@@ -1793,6 +1797,13 @@ t.prt()
 #output:
 <__main__.Test instance at 0x100771878>
 __main__.Test
+
+ex1:
+p= ("app",10)
+p.name會 = app
+p.age 會 = 10
+# 用函數包起來
+_init_(p,"app",10)
 ```
 
 ### 類的方法(def)

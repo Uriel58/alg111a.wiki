@@ -331,7 +331,7 @@ output:
 | (var) | 映射變數（字典參數）                                         |
 | m.n.  | m 是顯示的最小總寬度，n 是小數點后的位數（如果可用的話）     |
 
-str.format()..............................................
+str.format() === %
 
 - f-string
 
@@ -626,7 +626,7 @@ print（type (emptyDict))
 {}
 Length: 0
 <class 'dict'>
-..........................................................
+
 dict['one'] = “1 - 菜鳥教程”
 dict[2] = “2 - 菜鳥工具”
 
@@ -640,8 +640,6 @@ print （tinydict. values（）） # 輸出所有值
 output:
 1 - 菜鳥教程
 2 - 菜鳥工具
-#只輸出print （tinydict）print （ tinydict. keys（））print （tinydict. values（）） 
-#print (dict['one' ]）print （dict[2] ）沒有搜索到
 {'name': 'runoob', 'code': 1, 'site': 'www.runoob.com'}
 dict_keys(['name', 'code', 'site'])
 dict_values(['runoob', 1, 'www.runoob.com'])
@@ -957,7 +955,7 @@ listdemo = ['Google'，'Runoob'， 'Taobao']
 {'Google'： 6， 'Runoob' : 6, 'Taobao': 6}
 
 #提供三個數位，以三個數位為鍵，三個數位的平方為值來創建字典
-...............................................................
+
 >>> dic = {x: x**2 for x in (2, 4, 6) }
 >>> dic
 {2： 4， 4： 16， 6： 36}
